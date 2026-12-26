@@ -2,7 +2,7 @@
 
 An illustrated guide to how Snowflake IDs work, and my first project in LaTeX.
 
-**[Read the PDF](https://raw.githubusercontent.com/liquiddevelopmentnet/snowflake/master/Snowflake%20ID.pdf)**
+**[Read the PDF](https://raw.githubusercontent.com/fnnbe/snowflake/master/Snowflake%20ID.pdf)**
 [View the LaTeX source](./Snowflake%20ID.tex)
 
 ## Background
